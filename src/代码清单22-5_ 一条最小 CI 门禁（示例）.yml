@@ -1,0 +1,28 @@
+# 一条最小门禁：构建成立 + 单元测试全绿，即放行。
+# 集成测试不进这条门禁：它要真设备，本地跑（清单 22-4 的口令），全量回归时再整体复用放大
+# action 主版本号取自 GitHub Releases 实测（P008 取证，实测日期 2026-10-31）：
+# checkout v7（实测 v7.0.1）、setup-java v6（实测 v6.1.0）、setup-gradle v6（实测 v6.4.1）
+name: quality-gate
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取代码
+        uses: actions/checkout@v7
+
+      - name: 装 JDK 17（AGP 9.x 要求）
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Gradle 缓存与包装器校验
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: 最小门禁：构建成立 + 单元测试全绿
+        run: ./gradlew assembleDebug testDebugUnitTest

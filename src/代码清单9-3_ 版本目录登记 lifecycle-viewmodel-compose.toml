@@ -1,0 +1,11 @@
+# 写入工程根下 gradle/libs.versions.toml 的 [libraries] 段。
+# 本书锁定口径：lifecycle 族随 Compose BOM 2026.09.00 映射、不单独锁小版本，
+# 因此这里不写死 version 串；在你自己的工程里登记时，version 位以所用
+# BOM 映射页给出的对应版本号补全（对照映射页抄，禁止凭印象填号）。
+# 在模块 build.gradle.kts 的 dependencies 中引入：
+#   implementation(libs.androidx.lifecycle.viewmodel.compose)
+#   implementation(libs.androidx.lifecycle.runtime.compose)
+# 第二条是给清单 9-5 备的：collectAsStateWithLifecycle 住在 runtime-compose 里
+[libraries]
+androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose" }
+androidx-lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose" }

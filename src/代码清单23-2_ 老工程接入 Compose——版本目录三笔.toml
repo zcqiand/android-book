@@ -1,0 +1,8 @@
+[plugins]
+# Compose 编译器插件：版本与 Kotlin 同号，version.ref 指向工程既有的 kotlin 条目
+android-compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+
+[libraries]
+# BOM 一个版本号管一族 Compose 库；material3 不写版本号，由 BOM 供给
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version = "2026.09.00" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }

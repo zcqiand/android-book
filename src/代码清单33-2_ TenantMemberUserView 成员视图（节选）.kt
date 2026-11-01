@@ -1,0 +1,31 @@
+@Serializable
+
+data class TenantMemberUserView (
+
+    @Contextual @SerialName(value = "id")
+    val id: kotlin.uuid.Uuid,
+
+    @Contextual @SerialName(value = "tenantId")
+    val tenantId: kotlin.uuid.Uuid,
+
+    @SerialName(value = "username")
+    val username: kotlin.String,
+
+    @Contextual @SerialName(value = "status")
+    val status: TenantMemberStatus,
+
+    @SerialName(value = "roleIds")
+    val roleIds: kotlin.collections.List<kotlin.String>,
+
+    @SerialName(value = "createdAt")
+    val createdAt: kotlin.String,
+
+    @SerialName(value = "updatedAt")
+    val updatedAt: kotlin.String,
+
+    @SerialName(value = "email")
+    val email: kotlin.String? = null
+
+) {
+
+}

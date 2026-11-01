@@ -1,0 +1,15 @@
+[versions]
+# Room 三件（runtime / compiler / ktx）必须同版号，混版会在运行期对不上号
+room = "2.8.5"       # 截至 Room 2.8.5 版本（版本照录 version-lock 基线，勿自填）
+ksp = "2.3.13"       # 截至 KSP 插件 2.3.13 版本（配对判据与备选见正文）
+
+[libraries]
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+# 运行期两件：runtime 提供核心 API 并携带协程与 Flow 扩展；room-ktx 自 2.7 起为空壳过渡件，协程/Flow 扩展由 room-runtime 携带，登记 ktx 仅为向后兼容惯例，三构件同版号
+room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+# room-compiler 是注解处理器，走 ksp 配置引入，不进 implementation（见清单 16-2）
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+
+[plugins]
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+# 预期效果: Gradle Sync 通过，Build 面板无报错，Room 与 KSP 就位。

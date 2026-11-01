@@ -1,0 +1,22 @@
+[versions]
+# Hilt 与它的注解处理器同版号，一起锁在 2.60.1
+hilt = "2.60.1"
+# androidx.hilt 是 Google 维护的 AndroidX 补件（导航桥接等），版本线独立于 Hilt 主件
+androidxHilt = "1.4.0"
+# KSP 与 Kotlin 版本解耦：截至 KSP 2.3.x 版本，可在 2.3.12/2.3.13 内实测裁定。
+# 升级 Kotlin 时不必跟着改写这一行，这正是 KSP 取代 kapt 的核心收益之一
+ksp = "2.3.13"
+
+[plugins]
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+
+[libraries]
+# 运行期主件与编译期处理器：processor 只在 ksp 配置出现，不打进 apk
+hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
+hilt-compiler = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "hilt" }
+# androidx 侧两件：navigation-compose 提供 hiltViewModel()，compiler 处理它的生命周期回调
+androidx-hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navigation-compose", version.ref = "androidxHilt" }
+androidx-hilt-compiler = { group = "androidx.hilt", name = "hilt-compiler", version.ref = "androidxHilt" }
+# 运行：改完 gradle/libs.versions.toml 后点 Gradle Sync。
+# 预期效果: 同步通过，libs.plugins.hilt、libs.hilt.android 等访问器出现在构建脚本的自动补全里。

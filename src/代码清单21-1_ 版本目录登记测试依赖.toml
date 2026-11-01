@@ -1,0 +1,23 @@
+[versions]
+# 截至 4.13.2 版本为 JUnit 4 线终版，多年稳定未动
+junit = "4.13.2"
+# coroutines-test 与协程库同版号发布，随 1.11.0 一起锁
+coroutinesTest = "1.11.0"
+# androidx.test 线两件：截至 1.7.0 与 1.3.0 版本为 stable
+androidxTestRunner = "1.7.0"
+androidxTestExtJunit = "1.3.0"
+
+[libraries]
+# JVM 单元测试三件
+junit4 = { group = "junit", name = "junit", version.ref = "junit" }
+kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutinesTest" }
+androidx-test-ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidxTestExtJunit" }
+# 设备端界面测试三件：ui-test 两件随 Compose BOM 2026.09.00 映射，不写死版本号
+ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-test-runner = { group = "androidx.test", name = "runner", version.ref = "androidxTestRunner" }
+# 预期效果: 模块 build.gradle.kts 补齐两条通道——
+# testImplementation(libs.junit4, libs.kotlinx.coroutines.test)，
+# androidTestImplementation(platform(libs.androidx.compose.bom), libs.ui.test.junit4,
+#   libs.ui.test.manifest, libs.androidx.test.runner, libs.androidx.test.ext.junit)，
+# Gradle Sync 通过后 org.junit 与 androidx.compose.ui.test 相关 import 不再标红。

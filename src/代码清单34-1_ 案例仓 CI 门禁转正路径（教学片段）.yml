@@ -1,0 +1,27 @@
+# 沿清单 22-5 的骨架按案例仓实况改两处：JDK 21 对齐仓内工具链、
+# 关卡命令换成 test + assembleDebug；connected 段照 22 章原判不留（androidTest 通道为空）。
+# action 版本沿用清单 22-5 的同一轮取证（checkout v7 / setup-java v6 / setup-gradle v6）。
+name: quality-gate
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取代码
+        uses: actions/checkout@v7
+
+      - name: 装 JDK 21（仓内工具链锁定 21 系）
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Gradle 缓存与包装器校验
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: 门禁：测试全绿 + 构建成立
+        run: ./gradlew test assembleDebug

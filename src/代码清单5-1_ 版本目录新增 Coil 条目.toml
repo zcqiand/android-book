@@ -1,0 +1,7 @@
+# 这是增量，不是整文件替换：两小段分别并入文件里已有的 [versions] 与 [libraries] 表，其余行原样保留
+
+[versions]
+coil = "3.6.3"
+
+[libraries]
+coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" }

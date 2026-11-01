@@ -1,0 +1,22 @@
+<!-- activity_book_detail.xml：上半屏是 View 体系原装区域，一寸不动；
+     下半屏留一格 ComposeView 作为 Compose 界面的落点 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/book_detail_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/detail_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:textSize="20sp"
+        android:text="图书详情（View 体系原装区域）" />
+
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/compose_book_card"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

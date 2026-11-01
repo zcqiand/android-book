@@ -1,0 +1,14 @@
+[versions]
+# navigation-compose 截至 2.10.2 版本为 stable；版本取自本书 version-lock 基线，
+# 全书示例的 API 口径都按这个基线核对过，不要自行改填别的版本号
+navigationCompose = "2.10.2"
+
+[libraries]
+# 声明坐标后，模块构建脚本里才能用 libs.androidx.navigation.compose 访问器引用；
+# 访问器的点号层级与目录条目的连字符分段一一对应，group/name 两段必须与
+# Maven 坐标一字不差，写错只有在 Sync 时才报「找不到构件」
+androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigationCompose" }
+
+# 版本集中登记在这里做单一出处：模块构建脚本里只引用访问器、不写版本号，
+# 将来升级只改这一行，不会出现两处版本号各说各话
+# 预期效果: Gradle Sync 通过，External Libraries 中出现 navigation-compose 2.10.2 构件。

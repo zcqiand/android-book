@@ -1,0 +1,13 @@
+[versions]
+# 两个测试构件的版本取自发布渠道实测（P008 取证，实测日期 2026-10-31），
+# 照抄不要自行改号：uiautomator 2.4.0 为 maven-metadata 实测 latest/release；
+# androidxTestExtJunit 取 1.3.0（最新稳定版，1.4.0 线当前仍在 alpha 预发布）
+uiautomator = "2.4.0"
+androidxTestExtJunit = "1.3.0"
+
+[libraries]
+# 系统级控件交互：跨页面主流程脚本化的载体，只在 androidTest 侧使用
+androidx-test-uiautomator = { group = "androidx.test.uiautomator", name = "uiautomator", version.ref = "uiautomator" }
+# AndroidJUnit4 运行器与 ActivityScenarioRule 的出处：仪器化测试的标配底座
+androidx-test-ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidxTestExtJunit" }
+# 预期效果: Gradle Sync 通过，两个测试构件进入 External Libraries。

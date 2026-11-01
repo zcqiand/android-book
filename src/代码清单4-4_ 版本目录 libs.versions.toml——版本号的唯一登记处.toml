@@ -1,0 +1,18 @@
+[versions]
+agp = "9.5.0"                    # Android Gradle Plugin：Android 工程的构建插件
+kotlin = "2.4.21"                # Kotlin 编译器与语言版本
+composeBom = "2026.09.00"        # Compose BOM：一个版本号管一族 Compose 库
+materialIconsExtended = "1.7.8"  # 扩展图标包：material3 1.4 起不再随 BOM 隐式携带，必须单独登记
+
+[libraries]
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+# 下面几行都不写 version：族内版本统一由上面的 BOM 对齐，这就是「一个版本号管一族」
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+# 图标包是唯一例外：BOM 不再捎带它，版本必须自己写（指向 [versions] 里的 1.7.8）
+androidx-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended", version.ref = "materialIconsExtended" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

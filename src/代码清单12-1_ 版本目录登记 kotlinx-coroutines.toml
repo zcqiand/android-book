@@ -1,0 +1,8 @@
+[versions]
+# 截至 1.11.0 版本为 stable，版本取自本书 version-lock 基线，不要自行改填别的号
+coroutines = "1.11.0"
+
+[libraries]
+# android 构件携带主线程调度器，纯 Kotlin 构件跑不了界面；两件同版号，一起锁
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+# 预期效果: Gradle Sync 通过，kotlinx.coroutines 包下的 import 不再标红。

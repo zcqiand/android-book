@@ -1,0 +1,1802 @@
+[
+  {
+    "title": "代码清单1-1: 第一个可组合函数与它的求值",
+    "lang": "kotlin",
+    "chapter_file": "chapter-001.md",
+    "line": 58,
+    "extracted_file": "src\\代码清单1-1_ 第一个可组合函数与它的求值.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单1-2: View 体系的命令式写法对照",
+    "lang": "kotlin",
+    "chapter_file": "chapter-001.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单1-2_ View 体系的命令式写法对照.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-1: 变量声明与类型推断（阅读进度）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-002.md",
+    "line": 45,
+    "extracted_file": "src\\代码清单2-1_ 变量声明与类型推断（阅读进度）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-2: 默认参数与单表达式函数（格式化进度文案）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-002.md",
+    "line": 64,
+    "extracted_file": "src\\代码清单2-2_ 默认参数与单表达式函数（格式化进度文案）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-3: when 表达式与 if 表达式（进度分级）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-002.md",
+    "line": 82,
+    "extracted_file": "src\\代码清单2-3_ when 表达式与 if 表达式（进度分级）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-4: 安全调用 ?. 与智能转换（查昵称）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-002.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单2-4_ 安全调用 _. 与智能转换（查昵称）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-5: 空合并 ?: 与错误处理惯用法（解析页数）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-002.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单2-5_ 空合并 __ 与错误处理惯用法（解析页数）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-6: 非空断言 !! 的风险演示（故意失败）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-002.md",
+    "line": 193,
+    "extracted_file": "src\\代码清单2-6_ 非空断言 !! 的风险演示（故意失败）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-7: Java 风格的订单摘要生成（待改写）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-002.md",
+    "line": 220,
+    "extracted_file": "src\\代码清单2-7_ Java 风格的订单摘要生成（待改写）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-8: 惯用 Kotlin 的参考改写",
+    "lang": "kotlin",
+    "chapter_file": "chapter-002.md",
+    "line": 264,
+    "extracted_file": "src\\代码清单2-8_ 惯用 Kotlin 的参考改写.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-1: 数据类与编译器自动生成的方法",
+    "lang": "kotlin",
+    "chapter_file": "chapter-003.md",
+    "line": 26,
+    "extracted_file": "src\\代码清单3-1_ 数据类与编译器自动生成的方法.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-2: 密封接口建模加载结果与 when 穷举",
+    "lang": "kotlin",
+    "chapter_file": "chapter-003.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单3-2_ 密封接口建模加载结果与 when 穷举.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-3: object 单例与伴生对象工厂",
+    "lang": "kotlin",
+    "chapter_file": "chapter-003.md",
+    "line": 80,
+    "extracted_file": "src\\代码清单3-3_ object 单例与伴生对象工厂.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-4: 给 List 与 String 外挂扩展",
+    "lang": "kotlin",
+    "chapter_file": "chapter-003.md",
+    "line": 118,
+    "extracted_file": "src\\代码清单3-4_ 给 List 与 String 外挂扩展.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-5: map/filter/firstOrNull 链式处理",
+    "lang": "kotlin",
+    "chapter_file": "chapter-003.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单3-5_ map_filter_firstOrNull 链式处理.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-6: Java 风格的高优先级任务查找（改写前）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-003.md",
+    "line": 232,
+    "extracted_file": "src\\代码清单3-6_ Java 风格的高优先级任务查找（改写前）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-7: 惯用 Kotlin 的同一逻辑（改写后）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-003.md",
+    "line": 275,
+    "extracted_file": "src\\代码清单3-7_ 惯用 Kotlin 的同一逻辑（改写后）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-1: settings.gradle.kts 国内镜像仓库配置",
+    "lang": "kotlin",
+    "chapter_file": "chapter-004.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单4-1_ settings.gradle.kts 国内镜像仓库配置.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-3: 首个界面——两行问候出自同一个可组合函数",
+    "lang": "kotlin",
+    "chapter_file": "chapter-004.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单4-3_ 首个界面——两行问候出自同一个可组合函数.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-4: 版本目录 libs.versions.toml——版本号的唯一登记处",
+    "lang": "toml",
+    "chapter_file": "chapter-004.md",
+    "line": 225,
+    "extracted_file": "src\\代码清单4-4_ 版本目录 libs.versions.toml——版本号的唯一登记处.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单4-5: wrapper 配置示例——锁定 Gradle 本体版本",
+    "lang": "properties",
+    "chapter_file": "chapter-004.md",
+    "line": 250,
+    "extracted_file": "src\\代码清单4-5_ wrapper 配置示例——锁定 Gradle 本体版本.properties",
+    "source": null
+  },
+  {
+    "title": "代码清单4-6: app/build.gradle.kts 关键段——SDK 三件与依赖接线",
+    "lang": "kotlin",
+    "chapter_file": "chapter-004.md",
+    "line": 266,
+    "extracted_file": "src\\代码清单4-6_ app_build.gradle.kts 关键段——SDK 三件与依赖接线.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单5-1: 版本目录新增 Coil 条目",
+    "lang": "toml",
+    "chapter_file": "chapter-005.md",
+    "line": 78,
+    "extracted_file": "src\\代码清单5-1_ 版本目录新增 Coil 条目.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单5-2: 模块脚本引入 coil-compose",
+    "lang": "kotlin",
+    "chapter_file": "chapter-005.md",
+    "line": 90,
+    "extracted_file": "src\\代码清单5-2_ 模块脚本引入 coil-compose.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单5-3: 清单文件声明网络权限（示例）",
+    "lang": "xml",
+    "chapter_file": "chapter-005.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单5-3_ 清单文件声明网络权限（示例）.xml",
+    "source": null
+  },
+  {
+    "title": "代码清单5-4: ProfileTag 标签组件",
+    "lang": "kotlin",
+    "chapter_file": "chapter-005.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单5-4_ ProfileTag 标签组件.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单5-5: Avatar 头像组件",
+    "lang": "kotlin",
+    "chapter_file": "chapter-005.md",
+    "line": 153,
+    "extracted_file": "src\\代码清单5-5_ Avatar 头像组件.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单5-6: 名片页组装与入口",
+    "lang": "kotlin",
+    "chapter_file": "chapter-005.md",
+    "line": 194,
+    "extracted_file": "src\\代码清单5-6_ 名片页组装与入口.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-1: Row/Column 主轴与交叉轴演示",
+    "lang": "kotlin",
+    "chapter_file": "chapter-006.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单6-1_ Row_Column 主轴与交叉轴演示.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-2: Box 层叠与角标对齐",
+    "lang": "kotlin",
+    "chapter_file": "chapter-006.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单6-2_ Box 层叠与角标对齐.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-3: Modifier 顺序对照组",
+    "lang": "kotlin",
+    "chapter_file": "chapter-006.md",
+    "line": 174,
+    "extracted_file": "src\\代码清单6-3_ Modifier 顺序对照组.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-4: 设置页原型（本章交付物）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-006.md",
+    "line": 264,
+    "extracted_file": "src\\代码清单6-4_ 设置页原型（本章交付物）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-5: 教学故意失败——嵌套同向滚动触发约束崩溃",
+    "lang": "kotlin",
+    "chapter_file": "chapter-006.md",
+    "line": 441,
+    "extracted_file": "src\\代码清单6-5_ 教学故意失败——嵌套同向滚动触发约束崩溃.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-6: 修复版——表头降级为普通子项",
+    "lang": "kotlin",
+    "chapter_file": "chapter-006.md",
+    "line": 477,
+    "extracted_file": "src\\代码清单6-6_ 修复版——表头降级为普通子项.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-1: libs.versions.toml 新增 material-icons-extended 条目",
+    "lang": "toml",
+    "chapter_file": "chapter-007.md",
+    "line": 60,
+    "extracted_file": "src\\代码清单7-1_ libs.versions.toml 新增 material-icons-extended 条目.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单7-2: 模块 build.gradle.kts 引入 material-icons-extended",
+    "lang": "kotlin",
+    "chapter_file": "chapter-007.md",
+    "line": 72,
+    "extracted_file": "src\\代码清单7-2_ 模块 build.gradle.kts 引入 material-icons-extended.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-3: M3 主题配置与暗色一键切换（ThemeTogglingDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-007.md",
+    "line": 84,
+    "extracted_file": "src\\代码清单7-3_ M3 主题配置与暗色一键切换（ThemeTogglingDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-4: 带搜索过滤的联系人列表（ContactScreen.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-007.md",
+    "line": 168,
+    "extracted_file": "src\\代码清单7-4_ 带搜索过滤的联系人列表（ContactScreen.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-5: 无 key 与有 key 的列表行为对照（KeyComparisonDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-007.md",
+    "line": 353,
+    "extracted_file": "src\\代码清单7-5_ 无 key 与有 key 的列表行为对照（KeyComparisonDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-1: remember 与 mutableStateOf 最小计数例",
+    "lang": "kotlin",
+    "chapter_file": "chapter-008.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单8-1_ remember 与 mutableStateOf 最小计数例.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-2: 计数/开关/文本回显三交互页（本章交付物）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-008.md",
+    "line": 143,
+    "extracted_file": "src\\代码清单8-2_ 计数_开关_文本回显三交互页（本章交付物）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-3: 教学故意失败——remember 放进条件分支，状态随分支生灭",
+    "lang": "kotlin",
+    "chapter_file": "chapter-008.md",
+    "line": 285,
+    "extracted_file": "src\\代码清单8-3_ 教学故意失败——remember 放进条件分支，状态随分支生灭.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-4: 修复版——remember 提到分支外，状态随页面存活",
+    "lang": "kotlin",
+    "chapter_file": "chapter-008.md",
+    "line": 357,
+    "extracted_file": "src\\代码清单8-4_ 修复版——remember 提到分支外，状态随页面存活.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-1: 状态提升前的计数卡片（状态关在组件里）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-009.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单9-1_ 状态提升前的计数卡片（状态关在组件里）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-2: 状态提升后的无状态计数卡片",
+    "lang": "kotlin",
+    "chapter_file": "chapter-009.md",
+    "line": 76,
+    "extracted_file": "src\\代码清单9-2_ 状态提升后的无状态计数卡片.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-3: 版本目录登记 lifecycle-viewmodel-compose",
+    "lang": "toml",
+    "chapter_file": "chapter-009.md",
+    "line": 157,
+    "extracted_file": "src\\代码清单9-3_ 版本目录登记 lifecycle-viewmodel-compose.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单9-4: 把状态搬进 ViewModel",
+    "lang": "kotlin",
+    "chapter_file": "chapter-009.md",
+    "line": 175,
+    "extracted_file": "src\\代码清单9-4_ 把状态搬进 ViewModel.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-5: StateFlow 暴露状态与生命周期感知收集",
+    "lang": "kotlin",
+    "chapter_file": "chapter-009.md",
+    "line": 257,
+    "extracted_file": "src\\代码清单9-5_ StateFlow 暴露状态与生命周期感知收集.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-6: 密封接口建模回显状态",
+    "lang": "kotlin",
+    "chapter_file": "chapter-009.md",
+    "line": 349,
+    "extracted_file": "src\\代码清单9-6_ 密封接口建模回显状态.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-7: 重构前的交互页（三处 remember 散在组件里）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-009.md",
+    "line": 388,
+    "extracted_file": "src\\代码清单9-7_ 重构前的交互页（三处 remember 散在组件里）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-8: 重构后的 InteractionViewModel（三态合一）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-009.md",
+    "line": 460,
+    "extracted_file": "src\\代码清单9-8_ 重构后的 InteractionViewModel（三态合一）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-9: 重构后的无状态交互页",
+    "lang": "kotlin",
+    "chapter_file": "chapter-009.md",
+    "line": 510,
+    "extracted_file": "src\\代码清单9-9_ 重构后的无状态交互页.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-1: LaunchedEffect 倒计时与 key 重启演示",
+    "lang": "kotlin",
+    "chapter_file": "chapter-010.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单10-1_ LaunchedEffect 倒计时与 key 重启演示.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-2: HeartbeatBus 订阅清理与 rememberUpdatedState（ThresholdPanel.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-010.md",
+    "line": 173,
+    "extracted_file": "src\\代码清单10-2_ HeartbeatBus 订阅清理与 rememberUpdatedState（ThresholdPanel.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-3: 计时器页 TimerScreen（本章交付物）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-010.md",
+    "line": 364,
+    "extracted_file": "src\\代码清单10-3_ 计时器页 TimerScreen（本章交付物）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-4: 教学故意失败——订阅不清理导致泄漏（TimerScreenLeaky.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-010.md",
+    "line": 530,
+    "extracted_file": "src\\代码清单10-4_ 教学故意失败——订阅不清理导致泄漏（TimerScreenLeaky.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-5: 修复版——DisposableEffect 接管清理（TimerScreenFixed.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-010.md",
+    "line": 633,
+    "extracted_file": "src\\代码清单10-5_ 修复版——DisposableEffect 接管清理（TimerScreenFixed.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-1: libs.versions.toml 登记 navigation-compose",
+    "lang": "toml",
+    "chapter_file": "chapter-011.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单11-1_ libs.versions.toml 登记 navigation-compose.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单11-2: 模块 build.gradle.kts 引入 navigation-compose",
+    "lang": "kotlin",
+    "chapter_file": "chapter-011.md",
+    "line": 42,
+    "extracted_file": "src\\代码清单11-2_ 模块 build.gradle.kts 引入 navigation-compose.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-3: 双页最小导航（NavHostDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-011.md",
+    "line": 77,
+    "extracted_file": "src\\代码清单11-3_ 双页最小导航（NavHostDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-4: 带参数跳转与空值兜底（DetailNavDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-011.md",
+    "line": 191,
+    "extracted_file": "src\\代码清单11-4_ 带参数跳转与空值兜底（DetailNavDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-5: 返回值回传——savedStateHandle 通道（ResultPassDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-011.md",
+    "line": 314,
+    "extracted_file": "src\\代码清单11-5_ 返回值回传——savedStateHandle 通道（ResultPassDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-6: 三级页面+底部导航完整路由图（NavCompleteDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-011.md",
+    "line": 519,
+    "extracted_file": "src\\代码清单11-6_ 三级页面+底部导航完整路由图（NavCompleteDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-1: 版本目录登记 kotlinx-coroutines",
+    "lang": "toml",
+    "chapter_file": "chapter-012.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单12-1_ 版本目录登记 kotlinx-coroutines.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单12-2: 挂起函数把异步写成顺序样式",
+    "lang": "kotlin",
+    "chapter_file": "chapter-012.md",
+    "line": 40,
+    "extracted_file": "src\\代码清单12-2_ 挂起函数把异步写成顺序样式.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-3: 结构化取消与孤儿任务的对照演示",
+    "lang": "kotlin",
+    "chapter_file": "chapter-012.md",
+    "line": 80,
+    "extracted_file": "src\\代码清单12-3_ 结构化取消与孤儿任务的对照演示.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-4: 冷流演示与 catch 错误处理",
+    "lang": "kotlin",
+    "chapter_file": "chapter-012.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单12-4_ 冷流演示与 catch 错误处理.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-5: 假网络层与三态 ViewModel（BookListPage.kt 上半）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-012.md",
+    "line": 214,
+    "extracted_file": "src\\代码清单12-5_ 假网络层与三态 ViewModel（BookListPage.kt 上半）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-6: 三态页界面接线（BookListPage.kt 下半）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-012.md",
+    "line": 288,
+    "extracted_file": "src\\代码清单12-6_ 三态页界面接线（BookListPage.kt 下半）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-7: 教学故意失败——任务挂错作用域导致销毁竞态",
+    "lang": "kotlin",
+    "chapter_file": "chapter-012.md",
+    "line": 428,
+    "extracted_file": "src\\代码清单12-7_ 教学故意失败——任务挂错作用域导致销毁竞态.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-1: 隐式动画入门——一次点击三处同时过渡（ImplicitAnimDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-013.md",
+    "line": 38,
+    "extracted_file": "src\\代码清单13-1_ 隐式动画入门——一次点击三处同时过渡（ImplicitAnimDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-2: 待办列表 animateItem——增删重排都有动画（AnimateItemDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-013.md",
+    "line": 164,
+    "extracted_file": "src\\代码清单13-2_ 待办列表 animateItem——增删重排都有动画（AnimateItemDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-3: 共享元素转场——列表封面飞入详情页（SharedElementDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-013.md",
+    "line": 328,
+    "extracted_file": "src\\代码清单13-3_ 共享元素转场——列表封面飞入详情页（SharedElementDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-4: AnimatedVisibility 展开收起——单开互斥 FAQ 组件（ExpandableCardDemo.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-013.md",
+    "line": 557,
+    "extracted_file": "src\\代码清单13-4_ AnimatedVisibility 展开收起——单开互斥 FAQ 组件（ExpandableCardDemo.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-1: 泛型上界约束与 out/in 型变演示",
+    "lang": "kotlin",
+    "chapter_file": "chapter-014.md",
+    "line": 31,
+    "extracted_file": "src\\代码清单14-1_ 泛型上界约束与 out_in 型变演示.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-2: 误用泛型的编译期报错对照（反例，无法通过编译）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-014.md",
+    "line": 83,
+    "extracted_file": "src\\代码清单14-2_ 误用泛型的编译期报错对照（反例，无法通过编译）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-3: 自定义委托属性 BoundedInt，写入口就地校验",
+    "lang": "kotlin",
+    "chapter_file": "chapter-014.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单14-3_ 自定义委托属性 BoundedInt，写入口就地校验.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-4: 中缀函数 shouldPass，校验写成一句断言",
+    "lang": "kotlin",
+    "chapter_file": "chapter-014.md",
+    "line": 180,
+    "extracted_file": "src\\代码清单14-4_ 中缀函数 shouldPass，校验写成一句断言.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-5: 协程异常传播三路径对照（launch、SupervisorJob、async）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-014.md",
+    "line": 221,
+    "extracted_file": "src\\代码清单14-5_ 协程异常传播三路径对照（launch、SupervisorJob、async）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-6: 带接收者的 lambda 构成最小菜单构建器",
+    "lang": "kotlin",
+    "chapter_file": "chapter-014.md",
+    "line": 310,
+    "extracted_file": "src\\代码清单14-6_ 带接收者的 lambda 构成最小菜单构建器.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-7: 类型安全表单描述 DSL 本体 FormSpec",
+    "lang": "kotlin",
+    "chapter_file": "chapter-014.md",
+    "line": 359,
+    "extracted_file": "src\\代码清单14-7_ 类型安全表单描述 DSL 本体 FormSpec.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-8: 字段与约束类型混用的编译期报错对照（反例，无法通过编译）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-014.md",
+    "line": 452,
+    "extracted_file": "src\\代码清单14-8_ 字段与约束类型混用的编译期报错对照（反例，无法通过编译）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-9: 表单 DSL 的 Compose 消费端 DynamicFormScreen",
+    "lang": "kotlin",
+    "chapter_file": "chapter-014.md",
+    "line": 483,
+    "extracted_file": "src\\代码清单14-9_ 表单 DSL 的 Compose 消费端 DynamicFormScreen.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-1: 版本目录登记网络层与序列化依赖",
+    "lang": "toml",
+    "chapter_file": "chapter-015.md",
+    "line": 33,
+    "extracted_file": "src\\代码清单15-1_ 版本目录登记网络层与序列化依赖.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单15-2: BookApi 挂起接口与 NetworkModule 组装",
+    "lang": "kotlin",
+    "chapter_file": "chapter-015.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单15-2_ BookApi 挂起接口与 NetworkModule 组装.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-3: 日志与公共头拦截器（token 缝位预留）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-015.md",
+    "line": 123,
+    "extracted_file": "src\\代码清单15-3_ 日志与公共头拦截器（token 缝位预留）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-4: 统一错误模型与异常映射",
+    "lang": "kotlin",
+    "chapter_file": "chapter-015.md",
+    "line": 181,
+    "extracted_file": "src\\代码清单15-4_ 统一错误模型与异常映射.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-5: 手工解析 JSON 的空安全账单（对照）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-015.md",
+    "line": 248,
+    "extracted_file": "src\\代码清单15-5_ 手工解析 JSON 的空安全账单（对照）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-6: @Serializable 类型安全模型层 BookDto",
+    "lang": "kotlin",
+    "chapter_file": "chapter-015.md",
+    "line": 303,
+    "extracted_file": "src\\代码清单15-6_ @Serializable 类型安全模型层 BookDto.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-7: 序列化往返测试与错误映射触发（本章交付物）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-015.md",
+    "line": 356,
+    "extracted_file": "src\\代码清单15-7_ 序列化往返测试与错误映射触发（本章交付物）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-1: 版本目录登记 Room 与 KSP 插件",
+    "lang": "toml",
+    "chapter_file": "chapter-016.md",
+    "line": 31,
+    "extracted_file": "src\\代码清单16-1_ 版本目录登记 Room 与 KSP 插件.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单16-2: 模块接入 KSP 插件与 Room 依赖",
+    "lang": "kotlin",
+    "chapter_file": "chapter-016.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单16-2_ 模块接入 KSP 插件与 Room 依赖.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-3: BookEntity——三件套之表声明",
+    "lang": "kotlin",
+    "chapter_file": "chapter-016.md",
+    "line": 74,
+    "extracted_file": "src\\代码清单16-3_ BookEntity——三件套之表声明.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-4: KSP 编译期校验对照（反例，无法通过编译）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-016.md",
+    "line": 96,
+    "extracted_file": "src\\代码清单16-4_ KSP 编译期校验对照（反例，无法通过编译）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-5: BookDao——三件套之数据访问声明",
+    "lang": "kotlin",
+    "chapter_file": "chapter-016.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单16-5_ BookDao——三件套之数据访问声明.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-6: AppDatabase——三件套之汇总入口",
+    "lang": "kotlin",
+    "chapter_file": "chapter-016.md",
+    "line": 159,
+    "extracted_file": "src\\代码清单16-6_ AppDatabase——三件套之汇总入口.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-7: 版本 2 的三处同步改动",
+    "lang": "kotlin",
+    "chapter_file": "chapter-016.md",
+    "line": 210,
+    "extracted_file": "src\\代码清单16-7_ 版本 2 的三处同步改动.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-8: AppDb 单例供给",
+    "lang": "kotlin",
+    "chapter_file": "chapter-016.md",
+    "line": 244,
+    "extracted_file": "src\\代码清单16-8_ AppDb 单例供给.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-9: BookListViewModel 缓存版",
+    "lang": "kotlin",
+    "chapter_file": "chapter-016.md",
+    "line": 286,
+    "extracted_file": "src\\代码清单16-9_ BookListViewModel 缓存版.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-10: 数据页接线与手工装配",
+    "lang": "kotlin",
+    "chapter_file": "chapter-016.md",
+    "line": 382,
+    "extracted_file": "src\\代码清单16-10_ 数据页接线与手工装配.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-1: 改造前的手工装配态（教学片段，非仓内文件）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-017.md",
+    "line": 29,
+    "extracted_file": "src\\代码清单17-1_ 改造前的手工装配态（教学片段，非仓内文件）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-2: 版本目录登记 Hilt 与 KSP",
+    "lang": "toml",
+    "chapter_file": "chapter-017.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单17-2_ 版本目录登记 Hilt 与 KSP.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单17-3: 模块构建脚本挂接 Hilt 插件与双 compiler",
+    "lang": "kotlin",
+    "chapter_file": "chapter-017.md",
+    "line": 209,
+    "extracted_file": "src\\代码清单17-3_ 模块构建脚本挂接 Hilt 插件与双 compiler.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-4: Application、Activity 与 ViewModel 三处注解接线",
+    "lang": "kotlin",
+    "chapter_file": "chapter-017.md",
+    "line": 253,
+    "extracted_file": "src\\代码清单17-4_ Application、Activity 与 ViewModel 三处注解接线.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-5: NetworkModule 与 DataModule 装配",
+    "lang": "kotlin",
+    "chapter_file": "chapter-017.md",
+    "line": 351,
+    "extracted_file": "src\\代码清单17-5_ NetworkModule 与 DataModule 装配.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-6: 改造后的网络客户端与验收步骤",
+    "lang": "kotlin",
+    "chapter_file": "chapter-017.md",
+    "line": 425,
+    "extracted_file": "src\\代码清单17-6_ 改造后的网络客户端与验收步骤.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-1: BookRepository——网络与缓存数据源统一",
+    "lang": "kotlin",
+    "chapter_file": "chapter-018.md",
+    "line": 60,
+    "extracted_file": "src\\代码清单18-1_ BookRepository——网络与缓存数据源统一.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-2: FakeBookApi 变体与弱网换接（教学临时态）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-018.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单18-2_ FakeBookApi 变体与弱网换接（教学临时态）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-3: BookListViewModel 的 Repository 版",
+    "lang": "kotlin",
+    "chapter_file": "chapter-018.md",
+    "line": 195,
+    "extracted_file": "src\\代码清单18-3_ BookListViewModel 的 Repository 版.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-1: 错误分级标签与分级路由（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-019.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单19-1_ 错误分级标签与分级路由（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-2: 应用级全局捕获 GlobalCrashGuard 与兜底界面（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-019.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单19-2_ 应用级全局捕获 GlobalCrashGuard 与兜底界面（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-3: 三级降级组件家族（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-019.md",
+    "line": 202,
+    "extracted_file": "src\\代码清单19-3_ 三级降级组件家族（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-4: BookApplication 接入全局捕获（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-019.md",
+    "line": 298,
+    "extracted_file": "src\\代码清单19-4_ BookApplication 接入全局捕获（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-5: 书单页临时埋雷按钮（教学片段，验收后拆除）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-019.md",
+    "line": 318,
+    "extracted_file": "src\\代码清单19-5_ 书单页临时埋雷按钮（教学片段，验收后拆除）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-1: 不稳定类型把参数比较降级为引用相等（===）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-020.md",
+    "line": 60,
+    "extracted_file": "src\\代码清单20-1_ 不稳定类型把参数比较降级为引用相等（===）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-2: 修复前的书架页——高频状态读在顶层，列表每轮重建实例",
+    "lang": "kotlin",
+    "chapter_file": "chapter-020.md",
+    "line": 142,
+    "extracted_file": "src\\代码清单20-2_ 修复前的书架页——高频状态读在顶层，列表每轮重建实例.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-3: 修复后的书架页——实例复用、稳定类型与状态下沉",
+    "lang": "kotlin",
+    "chapter_file": "chapter-020.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单20-3_ 修复后的书架页——实例复用、稳定类型与状态下沉.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-4: 用 dumpsys gfxinfo 采集帧耗时统计",
+    "lang": "bash",
+    "chapter_file": "chapter-020.md",
+    "line": 327,
+    "extracted_file": "src\\代码清单20-4_ 用 dumpsys gfxinfo 采集帧耗时统计.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单21-1: 版本目录登记测试依赖",
+    "lang": "toml",
+    "chapter_file": "chapter-021.md",
+    "line": 47,
+    "extracted_file": "src\\代码清单21-1_ 版本目录登记测试依赖.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单21-2: mapToApiError 四分支单元测试",
+    "lang": "kotlin",
+    "chapter_file": "chapter-021.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单21-2_ mapToApiError 四分支单元测试.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-3: FakeBookDao——内存替身数据源",
+    "lang": "kotlin",
+    "chapter_file": "chapter-021.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单21-3_ FakeBookDao——内存替身数据源.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-4: MainDispatcherRule 与 BookListViewModel 三发测试",
+    "lang": "kotlin",
+    "chapter_file": "chapter-021.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单21-4_ MainDispatcherRule 与 BookListViewModel 三发测试.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-5: 取消原样放行的守约测试",
+    "lang": "kotlin",
+    "chapter_file": "chapter-021.md",
+    "line": 245,
+    "extracted_file": "src\\代码清单21-5_ 取消原样放行的守约测试.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-6: BookRepository 两发测试——mock 网络层实战",
+    "lang": "kotlin",
+    "chapter_file": "chapter-021.md",
+    "line": 303,
+    "extracted_file": "src\\代码清单21-6_ BookRepository 两发测试——mock 网络层实战.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-7: 三态面板的语义树测试",
+    "lang": "kotlin",
+    "chapter_file": "chapter-021.md",
+    "line": 360,
+    "extracted_file": "src\\代码清单21-7_ 三态面板的语义树测试.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-8: 两条命令跑全部测试",
+    "lang": "bash",
+    "chapter_file": "chapter-021.md",
+    "line": 428,
+    "extracted_file": "src\\代码清单21-8_ 两条命令跑全部测试.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单22-1: 版本目录登记 UI Automator 与 androidx test",
+    "lang": "toml",
+    "chapter_file": "chapter-022.md",
+    "line": 36,
+    "extracted_file": "src\\代码清单22-1_ 版本目录登记 UI Automator 与 androidx test.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单22-2: 模块 build.gradle.kts 引入 androidTest 依赖",
+    "lang": "kotlin",
+    "chapter_file": "chapter-022.md",
+    "line": 52,
+    "extracted_file": "src\\代码清单22-2_ 模块 build.gradle.kts 引入 androidTest 依赖.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-3: 登录页接进 bookshelf——主流程从此存在（MainScreen.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-022.md",
+    "line": 80,
+    "extracted_file": "src\\代码清单22-3_ 登录页接进 bookshelf——主流程从此存在（MainScreen.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-4: 登录到列表主流程集成测试（LoginToShelfFlowTest.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-022.md",
+    "line": 175,
+    "extracted_file": "src\\代码清单22-4_ 登录到列表主流程集成测试（LoginToShelfFlowTest.kt）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-5: 一条最小 CI 门禁（示例）",
+    "lang": "yaml",
+    "chapter_file": "chapter-022.md",
+    "line": 244,
+    "extracted_file": "src\\代码清单22-5_ 一条最小 CI 门禁（示例）.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单23-1: 主题桥——宿主深色档位递进 Compose 的 ColorScheme",
+    "lang": "kotlin",
+    "chapter_file": "chapter-023.md",
+    "line": 54,
+    "extracted_file": "src\\代码清单23-1_ 主题桥——宿主深色档位递进 Compose 的 ColorScheme.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-2: 老工程接入 Compose——版本目录三笔",
+    "lang": "toml",
+    "chapter_file": "chapter-023.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单23-2_ 老工程接入 Compose——版本目录三笔.toml",
+    "source": null
+  },
+  {
+    "title": "代码清单23-3: 模块挂插件、开 compose 开关、挂依赖",
+    "lang": "kotlin",
+    "chapter_file": "chapter-023.md",
+    "line": 116,
+    "extracted_file": "src\\代码清单23-3_ 模块挂插件、开 compose 开关、挂依赖.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-4: 老布局里的 ComposeView 驻点（示例）",
+    "lang": "xml",
+    "chapter_file": "chapter-023.md",
+    "line": 137,
+    "extracted_file": "src\\代码清单23-4_ 老布局里的 ComposeView 驻点（示例）.xml",
+    "source": null
+  },
+  {
+    "title": "代码清单23-5: Activity 接线——ComposeView 承载 Compose 界面",
+    "lang": "kotlin",
+    "chapter_file": "chapter-023.md",
+    "line": 164,
+    "extracted_file": "src\\代码清单23-5_ Activity 接线——ComposeView 承载 Compose 界面.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-6: 嵌入的 Compose 卡片——角色取色与空书名兜底",
+    "lang": "kotlin",
+    "chapter_file": "chapter-023.md",
+    "line": 205,
+    "extracted_file": "src\\代码清单23-6_ 嵌入的 Compose 卡片——角色取色与空书名兜底.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-7: AndroidView 反向包裹旧评分控件",
+    "lang": "kotlin",
+    "chapter_file": "chapter-023.md",
+    "line": 277,
+    "extracted_file": "src\\代码清单23-7_ AndroidView 反向包裹旧评分控件.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-1: build.gradle.kts 增量段——env 维度双 flavor 与 BuildConfig 开关",
+    "lang": "kotlin",
+    "chapter_file": "chapter-024.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单24-1_ build.gradle.kts 增量段——env 维度双 flavor 与 BuildConfig 开关.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-2: NetworkModule 基址改读 BuildConfig.BASE_URL（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-024.md",
+    "line": 72,
+    "extracted_file": "src\\代码清单24-2_ NetworkModule 基址改读 BuildConfig.BASE_URL（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-3: keytool 生成上传 keystore",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 122,
+    "extracted_file": "src\\代码清单24-3_ keytool 生成上传 keystore.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-4: signingConfigs——签名凭据从 local.properties 或环境变量读入",
+    "lang": "kotlin",
+    "chapter_file": "chapter-024.md",
+    "line": 147,
+    "extracted_file": "src\\代码清单24-4_ signingConfigs——签名凭据从 local.properties 或环境变量读入.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-5: 构建发布 AAB 并核对产物",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 223,
+    "extracted_file": "src\\代码清单24-5_ 构建发布 AAB 并核对产物.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-6: bundletool 本地验证 AAB",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 240,
+    "extracted_file": "src\\代码清单24-6_ bundletool 本地验证 AAB.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-1: 案例仓生成的 AuthApi 登录请求（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-025.md",
+    "line": 29,
+    "extracted_file": "src\\代码清单25-1_ 案例仓生成的 AuthApi 登录请求（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/lab/shared/api/AuthApi.kt"
+  },
+  {
+    "title": "代码清单25-2: 生成层请求配置骨架",
+    "lang": "kotlin",
+    "chapter_file": "chapter-025.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单25-2_ 生成层请求配置骨架.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/lab/shared/infrastructure/RequestConfig.kt"
+  },
+  {
+    "title": "代码清单25-3: TokenHolder 与 token 注入拦截器（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-025.md",
+    "line": 113,
+    "extracted_file": "src\\代码清单25-3_ TokenHolder 与 token 注入拦截器（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-4: 案例仓 TokenHolder（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-025.md",
+    "line": 145,
+    "extracted_file": "src\\代码清单25-4_ 案例仓 TokenHolder（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/core/ApiGlue.kt"
+  },
+  {
+    "title": "代码清单25-5: bearerClientConfig 经 ktor Auth 插件注入（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-025.md",
+    "line": 156,
+    "extracted_file": "src\\代码清单25-5_ bearerClientConfig 经 ktor Auth 插件注入（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/core/ApiGlue.kt"
+  },
+  {
+    "title": "代码清单25-6: SessionGuard 事件总线与 401 拦截器（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-025.md",
+    "line": 181,
+    "extracted_file": "src\\代码清单25-6_ SessionGuard 事件总线与 401 拦截器（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-7: 缝位落位后的 createClient 完整装配（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-025.md",
+    "line": 225,
+    "extracted_file": "src\\代码清单25-7_ 缝位落位后的 createClient 完整装配（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-8: 界面层消费会话事件跳登录（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-025.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单25-8_ 界面层消费会话事件跳登录（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单26-1: loginSeam 与登录结果收编",
+    "lang": "kotlin",
+    "chapter_file": "chapter-026.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单26-1_ loginSeam 与登录结果收编.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/app/LoginWire.kt"
+  },
+  {
+    "title": "代码清单26-2: EncryptedTokenStore 加密落盘",
+    "lang": "kotlin",
+    "chapter_file": "chapter-026.md",
+    "line": 166,
+    "extracted_file": "src\\代码清单26-2_ EncryptedTokenStore 加密落盘.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/app/EncryptedTokenStore.kt"
+  },
+  {
+    "title": "代码清单26-3: KeystoreTokenCipher 密钥与加解密",
+    "lang": "kotlin",
+    "chapter_file": "chapter-026.md",
+    "line": 211,
+    "extracted_file": "src\\代码清单26-3_ KeystoreTokenCipher 密钥与加解密.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/app/KeystoreTokenCipher.kt"
+  },
+  {
+    "title": "代码清单26-4: SessionStore 会话三态与清密",
+    "lang": "kotlin",
+    "chapter_file": "chapter-026.md",
+    "line": 280,
+    "extracted_file": "src\\代码清单26-4_ SessionStore 会话三态与清密.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/core/SessionStore.kt"
+  },
+  {
+    "title": "代码清单26-5: 启动自愈 restore 与登出 logout",
+    "lang": "kotlin",
+    "chapter_file": "chapter-026.md",
+    "line": 343,
+    "extracted_file": "src\\代码清单26-5_ 启动自愈 restore 与登出 logout.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ui/AuthViewModel.kt"
+  },
+  {
+    "title": "代码清单26-6: 三态路由把状态映射成页面",
+    "lang": "kotlin",
+    "chapter_file": "chapter-026.md",
+    "line": 380,
+    "extracted_file": "src\\代码清单26-6_ 三态路由把状态映射成页面.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/MainActivity.kt"
+  },
+  {
+    "title": "代码清单26-7: 检出冻结 tag 并确认",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 437,
+    "extracted_file": "src\\代码清单26-7_ 检出冻结 tag 并确认.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-8: 运行案例仓 JVM 单元测试",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 448,
+    "extracted_file": "src\\代码清单26-8_ 运行案例仓 JVM 单元测试.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-1: 接样单列表查询对象与三态过滤枚举",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单27-1_ 接样单列表查询对象与三态过滤枚举.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/core/ReceiptFlow.kt"
+  },
+  {
+    "title": "代码清单27-2: 三态过滤行（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 125,
+    "extracted_file": "src\\代码清单27-2_ 三态过滤行（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ReceiptListScreens.kt"
+  },
+  {
+    "title": "代码清单27-3: 列表屏状态声明与首次装载（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 152,
+    "extracted_file": "src\\代码清单27-3_ 列表屏状态声明与首次装载（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ReceiptListScreens.kt"
+  },
+  {
+    "title": "代码清单27-4: 过滤切换事件（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单27-4_ 过滤切换事件（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ReceiptListScreens.kt"
+  },
+  {
+    "title": "代码清单27-5: ReceiptsViewModel 装载与翻页（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 175,
+    "extracted_file": "src\\代码清单27-5_ ReceiptsViewModel 装载与翻页（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ui/ReceiptsViewModel.kt"
+  },
+  {
+    "title": "代码清单27-6: 列表体与列表行 key（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 237,
+    "extracted_file": "src\\代码清单27-6_ 列表体与列表行 key（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ReceiptListScreens.kt"
+  },
+  {
+    "title": "代码清单27-7: 批量提交与逐单回填（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 260,
+    "extracted_file": "src\\代码清单27-7_ 批量提交与逐单回填（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ReceiptListScreens.kt"
+  },
+  {
+    "title": "代码清单27-8: 表单字段与部分更新语义（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 307,
+    "extracted_file": "src\\代码清单27-8_ 表单字段与部分更新语义（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ui/ReceiptFormViewModel.kt"
+  },
+  {
+    "title": "代码清单27-9: 表单屏保存与错误呈现（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 374,
+    "extracted_file": "src\\代码清单27-9_ 表单屏保存与错误呈现（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/app/ReceiptScreens.kt"
+  },
+  {
+    "title": "代码清单27-10: 接样单删除 ViewModel",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 399,
+    "extracted_file": "src\\代码清单27-10_ 接样单删除 ViewModel.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ui/ReceiptDeleteViewModel.kt"
+  },
+  {
+    "title": "代码清单27-11: 详情 VM 一次取齐接样单与流程历史",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 444,
+    "extracted_file": "src\\代码清单27-11_ 详情 VM 一次取齐接样单与流程历史.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ui/ReceiptDetailViewModel.kt"
+  },
+  {
+    "title": "代码清单27-12: 流程历史时间线渲染（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-027.md",
+    "line": 498,
+    "extracted_file": "src\\代码清单27-12_ 流程历史时间线渲染（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/app/ReceiptScreens.kt"
+  },
+  {
+    "title": "代码清单28-1: 任务分配表单的 ViewModel（安排/取消/校验）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-028.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单28-1_ 任务分配表单的 ViewModel（安排_取消_校验）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ui/AssignTaskViewModel.kt"
+  },
+  {
+    "title": "代码清单28-2: 提交流转的守卫与请求组装",
+    "lang": "kotlin",
+    "chapter_file": "chapter-028.md",
+    "line": 129,
+    "extracted_file": "src\\代码清单28-2_ 提交流转的守卫与请求组装.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ui/ReceivingFlowViewModel.kt"
+  },
+  {
+    "title": "代码清单28-3: 数据录入 ViewModel 的改判相关核心面（摘录）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-028.md",
+    "line": 190,
+    "extracted_file": "src\\代码清单28-3_ 数据录入 ViewModel 的改判相关核心面（摘录）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ui/DataEntryViewModel.kt"
+  },
+  {
+    "title": "代码清单28-4: 改判走更新路的测试用例（摘录）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-028.md",
+    "line": 303,
+    "extracted_file": "src\\代码清单28-4_ 改判走更新路的测试用例（摘录）.kt",
+    "source": "code/lab-management-system-android/app/src/test/kotlin/io/xr/harness/ui/DataEntryViewModelTest.kt"
+  },
+  {
+    "title": "代码清单28-5: 报告四阶段的描述映射（摘录）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-028.md",
+    "line": 346,
+    "extracted_file": "src\\代码清单28-5_ 报告四阶段的描述映射（摘录）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/ReportPhase.kt"
+  },
+  {
+    "title": "代码清单28-6: 按阶段档位路由的提交缝（摘录）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-028.md",
+    "line": 403,
+    "extracted_file": "src\\代码清单28-6_ 按阶段档位路由的提交缝（摘录）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/harness/app/ReportWire.kt"
+  },
+  {
+    "title": "代码清单29-1: 功能子项覆盖标记 @Fn",
+    "lang": "kotlin",
+    "chapter_file": "chapter-029.md",
+    "line": 31,
+    "extracted_file": "src\\代码清单29-1_ 功能子项覆盖标记 @Fn.kt",
+    "source": "code/lab-management-system-android/app/src/test/kotlin/io/xr/harness/Fn.kt"
+  },
+  {
+    "title": "代码清单29-2: 把 @Fn 标记落成 trace.json 的监听器（摘录）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-029.md",
+    "line": 58,
+    "extracted_file": "src\\代码清单29-2_ 把 @Fn 标记落成 trace.json 的监听器（摘录）.kt",
+    "source": "code/lab-management-system-android/app/src/test/kotlin/io/xr/harness/HarnessTraceListener.kt"
+  },
+  {
+    "title": "代码清单29-3: 扩展字段补录 ViewModel 的 mock 测试（摘录）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-029.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单29-3_ 扩展字段补录 ViewModel 的 mock 测试（摘录）.kt",
+    "source": "code/lab-management-system-android/app/src/test/kotlin/io/xr/harness/ui/SampleExtViewModelTest.kt"
+  },
+  {
+    "title": "代码清单29-4: 案例仓补 UI 测试的依赖登记（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-029.md",
+    "line": 217,
+    "extracted_file": "src\\代码清单29-4_ 案例仓补 UI 测试的依赖登记（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-5: 三态过滤行的语义树测试（教学片段）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-029.md",
+    "line": 236,
+    "extracted_file": "src\\代码清单29-5_ 三态过滤行的语义树测试（教学片段）.kt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-6: 案例一交付操作单",
+    "lang": "bash",
+    "chapter_file": "chapter-029.md",
+    "line": 285,
+    "extracted_file": "src\\代码清单29-6_ 案例一交付操作单.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单30-1: bearerClientConfig 请求头注入缝（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单30-1_ bearerClientConfig 请求头注入缝（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/core/ApiGlue.kt"
+  },
+  {
+    "title": "代码清单30-2: switchTenantSeam 切租户换发 token 对（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 72,
+    "extracted_file": "src\\代码清单30-2_ switchTenantSeam 切租户换发 token 对（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/app/LoginWire.kt"
+  },
+  {
+    "title": "代码清单30-3: SessionStore 的租户身份位与清密（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单30-3_ SessionStore 的租户身份位与清密（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/core/SessionStore.kt"
+  },
+  {
+    "title": "代码清单30-4: sessionsLogin 生成契约（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 174,
+    "extracted_file": "src\\代码清单30-4_ sessionsLogin 生成契约（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/api/AuthApi.kt"
+  },
+  {
+    "title": "代码清单30-5: mapHttpError 失败归一（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 213,
+    "extracted_file": "src\\代码清单30-5_ mapHttpError 失败归一（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/core/ApiGlue.kt"
+  },
+  {
+    "title": "代码清单30-6: 启动自愈 restore（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 235,
+    "extracted_file": "src\\代码清单30-6_ 启动自愈 restore（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/ui/AuthViewModel.kt"
+  },
+  {
+    "title": "代码清单30-7: adminTenantsListTenants 生成契约（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 271,
+    "extracted_file": "src\\代码清单30-7_ adminTenantsListTenants 生成契约（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/api/AdminTenantsApi.kt"
+  },
+  {
+    "title": "代码清单30-8: adminTenantsSeams 组合入口与护栏（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 312,
+    "extracted_file": "src\\代码清单30-8_ adminTenantsSeams 组合入口与护栏（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/app/AdminTenantsWire.kt"
+  },
+  {
+    "title": "代码清单30-9: AdminTenantsViewModel 状态与动作（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 343,
+    "extracted_file": "src\\代码清单30-9_ AdminTenantsViewModel 状态与动作（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/ui/AdminTenantsViewModel.kt"
+  },
+  {
+    "title": "代码清单30-10: TenantsScreen 租户清单屏（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-030.md",
+    "line": 392,
+    "extracted_file": "src\\代码清单30-10_ TenantsScreen 租户清单屏（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/TenantScreens.kt"
+  },
+  {
+    "title": "代码清单31-1: TokenRequest 双 grant 契约（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-031.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单31-1_ TokenRequest 双 grant 契约（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/models/TokenRequest.kt"
+  },
+  {
+    "title": "代码清单31-2: oauthSeams 刷新缝（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-031.md",
+    "line": 52,
+    "extracted_file": "src\\代码清单31-2_ oauthSeams 刷新缝（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/app/OAuthWire.kt"
+  },
+  {
+    "title": "代码清单31-3: adoptOAuthToken 换对入账（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-031.md",
+    "line": 74,
+    "extracted_file": "src\\代码清单31-3_ adoptOAuthToken 换对入账（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/core/SessionStore.kt"
+  },
+  {
+    "title": "代码清单31-4: oAuthAuthorize 生成契约（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-031.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单31-4_ oAuthAuthorize 生成契约（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/api/OauthApi.kt"
+  },
+  {
+    "title": "代码清单31-5: authorize 签发与 state 校验（OAuthViewModel.kt）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-031.md",
+    "line": 147,
+    "extracted_file": "src\\代码清单31-5_ authorize 签发与 state 校验（OAuthViewModel.kt）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/ui/OAuthViewModel.kt"
+  },
+  {
+    "title": "代码清单31-6: 消费视角的跳板契约 authSsoAuthorize（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-031.md",
+    "line": 183,
+    "extracted_file": "src\\代码清单31-6_ 消费视角的跳板契约 authSsoAuthorize（节选）.kt",
+    "source": "code/lab-management-system-android/app/src/main/kotlin/io/xr/lab/shared/api/AuthApi.kt"
+  },
+  {
+    "title": "代码清单31-7: logoutSeam 服务端吊销（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-031.md",
+    "line": 214,
+    "extracted_file": "src\\代码清单31-7_ logoutSeam 服务端吊销（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/app/LoginWire.kt"
+  },
+  {
+    "title": "代码清单31-8: logout 动作（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-031.md",
+    "line": 240,
+    "extracted_file": "src\\代码清单31-8_ logout 动作（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/ui/AuthViewModel.kt"
+  },
+  {
+    "title": "代码清单31-9: clearSession 全端清密（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-031.md",
+    "line": 253,
+    "extracted_file": "src\\代码清单31-9_ clearSession 全端清密（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/core/SessionStore.kt"
+  },
+  {
+    "title": "代码清单32-1: SysRole 角色模型（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-032.md",
+    "line": 26,
+    "extracted_file": "src\\代码清单32-1_ SysRole 角色模型（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/models/SysRole.kt"
+  },
+  {
+    "title": "代码清单32-2: RoleMenuGrant 授权聚合（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-032.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单32-2_ RoleMenuGrant 授权聚合（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/models/RoleMenuGrant.kt"
+  },
+  {
+    "title": "代码清单32-3: tenantRoleMenusSetSysRoleMenus 整批授权契约（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-032.md",
+    "line": 111,
+    "extracted_file": "src\\代码清单32-3_ tenantRoleMenusSetSysRoleMenus 整批授权契约（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/api/TenantRoleMenusApi.kt"
+  },
+  {
+    "title": "代码清单32-4: rolesSeams 组合入口与护栏（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-032.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单32-4_ rolesSeams 组合入口与护栏（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/app/RolesWire.kt"
+  },
+  {
+    "title": "代码清单32-5: RolesViewModel 授权三动作（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-032.md",
+    "line": 197,
+    "extracted_file": "src\\代码清单32-5_ RolesViewModel 授权三动作（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/ui/RolesViewModel.kt"
+  },
+  {
+    "title": "代码清单32-6: RoleGrantsDialog 菜单授权对话框（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-032.md",
+    "line": 235,
+    "extracted_file": "src\\代码清单32-6_ RoleGrantsDialog 菜单授权对话框（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/RolesDialogs.kt"
+  },
+  {
+    "title": "代码清单32-7: buildMenuTree 平铺清单组树（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-032.md",
+    "line": 302,
+    "extracted_file": "src\\代码清单32-7_ buildMenuTree 平铺清单组树（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/core/MenuTree.kt"
+  },
+  {
+    "title": "代码清单32-8: 树的递归渲染（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-032.md",
+    "line": 346,
+    "extracted_file": "src\\代码清单32-8_ 树的递归渲染（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/MenusScreens.kt"
+  },
+  {
+    "title": "代码清单32-9: meGetMyMenus 有效菜单契约（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-032.md",
+    "line": 417,
+    "extracted_file": "src\\代码清单32-9_ meGetMyMenus 有效菜单契约（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/api/MeApi.kt"
+  },
+  {
+    "title": "代码清单33-1: 成员新建与状态切换契约（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 22,
+    "extracted_file": "src\\代码清单33-1_ 成员新建与状态切换契约（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/api/TenantMembersApi.kt"
+  },
+  {
+    "title": "代码清单33-2: TenantMemberUserView 成员视图（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单33-2_ TenantMemberUserView 成员视图（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/models/TenantMemberUserView.kt"
+  },
+  {
+    "title": "代码清单33-3: membersSeams 九缝组合与护栏（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单33-3_ membersSeams 九缝组合与护栏（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/app/MembersWire.kt"
+  },
+  {
+    "title": "代码清单33-4: MembersViewModel 加载、状态切换与邀请（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 177,
+    "extracted_file": "src\\代码清单33-4_ MembersViewModel 加载、状态切换与邀请（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/ui/MembersViewModel.kt"
+  },
+  {
+    "title": "代码清单33-5: assignRoles 全量覆盖加权威回读（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 224,
+    "extracted_file": "src\\代码清单33-5_ assignRoles 全量覆盖加权威回读（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/ui/MembersViewModel.kt"
+  },
+  {
+    "title": "代码清单33-6: 成员行动作与状态标签（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 237,
+    "extracted_file": "src\\代码清单33-6_ 成员行动作与状态标签（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/MembersScreens.kt"
+  },
+  {
+    "title": "代码清单33-7: statusLabel 状态标签映射（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 248,
+    "extracted_file": "src\\代码清单33-7_ statusLabel 状态标签映射（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/MembersScreens.kt"
+  },
+  {
+    "title": "代码清单33-8: TenantApplication 订阅模型（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 269,
+    "extracted_file": "src\\代码清单33-8_ TenantApplication 订阅模型（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/models/TenantApplication.kt"
+  },
+  {
+    "title": "代码清单33-9: tenantApplicationsSubscribeTenantApplication 订阅契约（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 299,
+    "extracted_file": "src\\代码清单33-9_ tenantApplicationsSubscribeTenantApplication 订阅契约（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/saas/identity/shared/api/TenantApplicationsApi.kt"
+  },
+  {
+    "title": "代码清单33-10: TenantApplicationsViewModel 订阅与更新（节选）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-033.md",
+    "line": 337,
+    "extracted_file": "src\\代码清单33-10_ TenantApplicationsViewModel 订阅与更新（节选）.kt",
+    "source": "code/saas-identity-platform-android/app/src/main/kotlin/io/xr/harness/ui/TenantApplicationsViewModel.kt"
+  },
+  {
+    "title": "代码清单34-1: 案例仓 CI 门禁转正路径（教学片段）",
+    "lang": "yaml",
+    "chapter_file": "chapter-034.md",
+    "line": 33,
+    "extracted_file": "src\\代码清单34-1_ 案例仓 CI 门禁转正路径（教学片段）.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单34-2: 案例二构建脚本 release 相关段（摘录）",
+    "lang": "kotlin",
+    "chapter_file": "chapter-034.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单34-2_ 案例二构建脚本 release 相关段（摘录）.kt",
+    "source": "code/saas-identity-platform-android/app/build.gradle.kts"
+  },
+  {
+    "title": "代码清单34-3: 案例二交付操作单",
+    "lang": "bash",
+    "chapter_file": "chapter-034.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单34-3_ 案例二交付操作单.sh",
+    "source": null
+  }
+]

@@ -1,0 +1,7 @@
+[versions]
+# 图标扩展包不随 BOM 隐式携带，版本必须在这里显式给出，Gradle 才能解析到坐标
+materialIconsExtended = "1.7.8"
+
+[libraries]
+# 声明坐标后，模块构建脚本里才能用 libs.androidx.material.icons.extended 访问器引用
+androidx-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended", version.ref = "materialIconsExtended" }

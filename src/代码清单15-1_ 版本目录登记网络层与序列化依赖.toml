@@ -1,0 +1,23 @@
+[versions]
+# 截至 3.0.0 版本为 stable，版本取自本书 version-lock 基线，不要自行改填别的号
+retrofit = "3.0.0"
+# 截至 5.5.1 版本为 stable，logging-interceptor 同版号，一起锁
+okhttp = "5.5.1"
+# 截至 1.12.0 版本为 stable；只锁 json 构件，core 构件会被它连带带进来
+kotlinxSerialization = "1.12.0"
+
+[libraries]
+# Retrofit 本体：3.0.0 起为 Kotlin 重写版，group 仍沿用 com.squareup.retrofit2
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+# 官方 kotlinx-serialization 转换器：随 Retrofit 3.x 一同发布，认准本体的 group 才不会引到旧件
+retrofit-kotlinx-serialization = { group = "com.squareup.retrofit2", name = "converter-kotlinx-serialization", version.ref = "retrofit" }
+# OkHttp 本体：真正干网络活的是它，Retrofit 只管把接口方法翻译成请求
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+# 日志拦截器：与本体同版号，调试期的眼睛
+okhttp-logging = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp" }
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+
+[plugins]
+# 序列化插件跟 Kotlin 语言同版本走：编译期给 @Serializable 类生成序列化器
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+# 预期效果: 模块级 build.gradle.kts 挂上 alias(libs.plugins.kotlin.serialization)，并 implementation 上述五条库，Gradle Sync 通过后 retrofit2 与 kotlinx.serialization 相关 import 不再标红。
