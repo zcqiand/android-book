@@ -4,13 +4,13 @@
 
 《Android 从入门到项目实践》是一本锚定当前稳定口径写作、面向工程化实战的 Android 开发教程书：基于 Kotlin 2.4.21 + Jetpack Compose 1.12（BOM 2026.09）+ Material 3 1.4 + target API 36（Google Play 2026-08-31 起的现行强制线），正面填补中文 Android 内容约 4-6 年的版本真空叠加范式断层。全书 Compose-first 从第一行代码讲起，跳过 XML View 历史包袱直接学现代 Android，以「一切皆可组合函数 + 声明式 UI + UI=f(state) + 状态只有一个写入口」为核心心智模型，从 Kotlin 前置补课起步，走到状态架构、导航、网络数据层与测试发布的工程化主线，最终在两个冻结 tag 的真实案例仓上完成企业级项目实践收官。正文版本口径以配套案例仓冻结工程实测为准，版本号统一收拢在版本目录 gradle/libs.versions.toml 中管理。
 
-全书 35 章四卷：卷一基础篇——建立 Compose 的心智模型（环境搭建、Kotlin 补课、组件模型、布局系统、Material 3 与列表渲染），卷二进阶篇——状态、副作用与导航（remember/State、状态提升与 ViewModel、LaunchedEffect 家族、Navigation Compose、协程与 Flow、动画），卷三综合能力篇——网络、数据、注入与质量保障（Retrofit、Room、Hilt、离线优先架构、三层测试与 CI 门禁、View 迁移、签名发布上架），卷四项目实战篇——从后端联调到两个真实可跑项目（契约联调、交付实验室管理系统与 SaaS 统一身份平台两个 Android 客户端，附 KMP 跨端前瞻）。你零基础或有一点任意语言的编程经验即可开读；从 XML View 体系迁移过来的在职工程师可从第 23 章互操作迁移路径切入，想专攻语言的学习者沿第 2、3 章 Kotlin 补课直入真实工程。
+全书 35 章四卷：卷一基础篇——建立 Compose 的心智模型（环境搭建、Kotlin 补课、组件模型、布局系统、Material 3 与列表渲染），卷二进阶篇——状态、副作用与导航（remember/State、状态提升与 ViewModel、LaunchedEffect 家族、Navigation Compose、协程与 Flow、动画），卷三综合能力篇——网络、数据、注入与质量保障（Retrofit、Room、Hilt、离线优先架构、三层测试与 CI 门禁、View 迁移、签名发布上架），卷四项目实战篇——从后端联调到两个真实可跑项目（契约联调、交付实验室管理系统与 SaaS 多租户多应用身份平台两个 Android 客户端，附 KMP 跨端前瞻）。你零基础或有一点任意语言的编程经验即可开读；从 XML View 体系迁移过来的在职工程师可从第 23 章互操作迁移路径切入，想专攻语言的学习者沿第 2、3 章 Kotlin 补课直入真实工程。
 
 ## 本书特点
 
 **第一，版本基线锁定，代码可运行。** 全书示例基于 Kotlin 2.4.21 + Compose BOM 2026.09.00 + Material 3 1.4 + target API 36 的 2026 技术面编写并实测，版本号只在版本目录与 Gradle wrapper 两处登记；Compose 1.12、Material 3 等代际特性全部纳入正文——学到的代码在当前基线上跑得起来，不是历史教材。
 
-**第二，双真实案例仓贯穿，终点不是示范小工具。** 卷四案例实战落在两个冻结 tag 的企业级仓上：实验室管理系统 Android 版（契约联调、登录代理化、接样单 CRUD、流程状态机）与 SaaS 统一身份平台 Android 版（多租户、SSO 授权码协议、RBAC 授权链、联调验收与生产发布），clone 后切到对应 tag 即可按章跟跑，无需任何第三方 API Key。
+**第二，双真实案例仓贯穿，终点不是示范小工具。** 卷四案例实战落在两个冻结 tag 的企业级仓上：实验室管理系统 Android 版（契约联调、登录代理化、接样单 CRUD、流程状态机）与 SaaS 多租户多应用身份平台 Android 版（多租户、SSO 授权码协议、RBAC 授权链、联调验收与生产发布），clone 后切到对应 tag 即可按章跟跑，无需任何第三方 API Key。
 
 **第三，决策导向：每处选型都有依据。** Compose 与 XML、StateFlow 与 LiveData、Hilt 与手动 DI、Retrofit 与 Ktor、KMP 取舍——每个技术选型都给出适用场景、选择理由与取舍分析，「在什么场景选什么方案」是全书反复训练的判断力，而非 API 手册。
 
